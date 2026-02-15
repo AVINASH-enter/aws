@@ -1,0 +1,12 @@
+/* App-specific styles can go here if needed, 
+   but we are mostly using global styles in index.css */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 0;
+}
